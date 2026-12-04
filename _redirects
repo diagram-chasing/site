@@ -15,3 +15,7 @@
 /2026/karnataka-sir /2026/sir/karnataka 301
 /2026/karnataka-sir/ /2026/sir/karnataka 301
 /2026/karnataka-sir/* /2026/sir/:splat 301
+/sir/* https://dc-state-of-the-sir.netlify.app/:splat 200
+/2026/state-of-the-sir /sir 301
+/2026/state-of-the-sir/ /sir 301
+/2026/state-of-the-sir/* /sir/:splat 301
