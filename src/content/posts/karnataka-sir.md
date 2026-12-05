@@ -4,12 +4,6 @@ description: The Election Commission says the final voter roll leaves out no eli
 base_url: ''
 slug: karnataka-sir
 link: /2026/sir
-subpages:
-  - label: Karnataka
-    url: /2026/sir/karnataka
-  - label: Uttar Pradesh
-    url: /2026/sir/uttar-pradesh
-    note: New
 published: true
 image: /images/2026-karnataka-sir.jpg
 gallery:
