@@ -19,3 +19,4 @@
 /2026/state-of-the-sir /sir 301
 /2026/state-of-the-sir/ /sir 301
 /2026/state-of-the-sir/* /sir/:splat 301
+/2026/marriage-story/* https://marriage-story.netlify.app/:splat 200
